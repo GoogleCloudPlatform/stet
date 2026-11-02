@@ -12,10 +12,10 @@ STET can be built manually using Go's native toolchain.
 2.  [Install Go 1.26+](https://golang.org/doc/install).
 3.  [Install `protoc` version 3](https://grpc.io/docs/protoc-installation/).
 4.  [Install Go plugins for the protocol compiler](https://grpc.io/docs/languages/go/quickstart/#prerequisites).
-    *   Specifically, run `go install
-        google.golang.org/protobuf/cmd/protoc-gen-go@v1.26` and `go install
-        google.golang.org/grpc/cmd/protoc-gen-go-grpc@v1.1`, then add `$(go env
-        GOPATH)/bin` to your `PATH`.
+    *   Specifically, run
+        `go install google.golang.org/protobuf/cmd/protoc-gen-go@v1.26` and
+        `go install google.golang.org/grpc/cmd/protoc-gen-go-grpc@v1.1`, then
+        add `$(go env GOPATH)/bin` to your `PATH`.
 5.  From the root of this source repository, run `make all` to vendor `.proto`
     files and compile `pb.go` sources.
 6.  Build STET via `go build github.com/GoogleCloudPlatform/stet/cmd/stet`.

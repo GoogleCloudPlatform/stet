@@ -38,11 +38,11 @@ To use the provided example `config.yaml`:
 When you create your Confidential VM instance, make sure to include the
 following metadata values:
 
-*   `tee-env-CIPHERTEXT_OBJECT=$CIPHER_URI`, where `$CIPHER_URI` is the gsutil
-    URI where your ciphertext was uploaded to.
+*   `tee-env-CIPHERTEXT_OBJECT=$CIPHER_URI`, where `$CIPHER_URI` is the Cloud
+    Storage URI (`gs://...`) where your ciphertext was uploaded to.
 
-*   `tee-env-PLAINTEXT_OBJECT=$PLAIN_URI`, where `$PLAIN_URI` is the gsutil URI
-    for the workload to upload the deciphered data to.
+*   `tee-env-PLAINTEXT_OBJECT=$PLAIN_URI`, where `$PLAIN_URI` is the Cloud
+    Storage URI (`gs://...`) for the workload to upload the deciphered data to.
 
 Once the VM is created and started, it will automatically run the workload and
 upload the decrypted data to the URI you specified. You can also inspect the VM
